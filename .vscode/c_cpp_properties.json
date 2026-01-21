@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/chenykk/Rockchip/RK3576_SDK/kernel/include/",
+                "/home/chenykk/Rockchip/RK3576_SDK/kernel/arch/arm64/include/",
+                "/home/chenykk/Rockchip/RK3576_SDK//kernel/arch/arm64/include/generated/"
+            ],
+            "defines": [],
+            "compilerPath": "/home/chenykk/Rockchip/RK3576_SDK/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-gcc",
+            "cStandard": "c17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "linux-gcc-x64",
+            "compileCommands": "${workspaceFolder}/compile_commands.json"
+        }
+        
+    ],
+    "version": 4
+}
